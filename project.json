@@ -1,0 +1,582 @@
+{
+	"name": "Brutal Ways to Die",
+	"next_row": "00000000000000da",
+	"place_id": 4218,
+	"assets": {
+		"2400000000000062": {
+			"type": "script",
+			"path": "scripts/autorun/Animations.client.lua",
+			"checksum": "fnv1a:94f95d8987aba03c"
+		},
+		"2400000000000063": {
+			"type": "script",
+			"path": "scripts/autorun/Animations.server.lua",
+			"checksum": "fnv1a:8c637bdc21ec0bd5"
+		},
+		"2400000000000064": {
+			"type": "script",
+			"path": "scripts/autorun/Camera.client.lua",
+			"checksum": "fnv1a:f761635003d2e780"
+		},
+		"2400000000000065": {
+			"type": "script",
+			"path": "scripts/autorun/ShiftLock.client.lua",
+			"checksum": "fnv1a:4822f4dfe0c0f623"
+		},
+		"2400000000000066": {
+			"type": "script",
+			"path": "scripts/autorun/Sprint.client.lua",
+			"checksum": "fnv1a:3484cac67d39f958"
+		},
+		"2400000000000067": {
+			"type": "script",
+			"path": "scripts/autorun/Sprint.server.lua",
+			"checksum": "fnv1a:bae50fda146575ea"
+		},
+		"2400000000000068": {
+			"type": "script",
+			"path": "scripts/shared/Animator.lua",
+			"checksum": "fnv1a:713e63237e41a937"
+		},
+		"2400000000000069": {
+			"type": "script",
+			"path": "scripts/shared/ClipPlayer.lua",
+			"checksum": "fnv1a:b3644682af33ba99"
+		},
+		"240000000000006a": {
+			"type": "script",
+			"path": "scripts/shared/Config.lua",
+			"checksum": "fnv1a:abe5d00712ba33d0"
+		},
+		"240000000000006b": {
+			"type": "script",
+			"path": "scripts/shared/SprintNet.lua",
+			"checksum": "fnv1a:e221ba82e3ece7e2"
+		},
+		"240000000000006d": {
+			"type": "script",
+			"path": "scripts/shared/animations/Falling.lua",
+			"checksum": "fnv1a:586129005d5ac31e"
+		},
+		"240000000000006e": {
+			"type": "script",
+			"path": "scripts/shared/animations/Idle.lua",
+			"checksum": "fnv1a:c8a9dd38cb5b455b"
+		},
+		"240000000000006f": {
+			"type": "script",
+			"path": "scripts/shared/animations/Jump.lua",
+			"checksum": "fnv1a:27ab26f64c3b6f64"
+		},
+		"2400000000000070": {
+			"type": "script",
+			"path": "scripts/shared/animations/Sprint.lua",
+			"checksum": "fnv1a:69d5b109c8a138f4"
+		},
+		"2400000000000071": {
+			"type": "script",
+			"path": "scripts/shared/animations/Walk.lua",
+			"checksum": "fnv1a:9510b524fe5980fc"
+		},
+		"2400000000000072": {
+			"type": "script",
+			"path": "scripts/autorun/Round.client.lua",
+			"checksum": "fnv1a:1286a2a10b9f5177"
+		},
+		"2400000000000073": {
+			"type": "script",
+			"path": "scripts/autorun/Round.server.lua",
+			"checksum": "fnv1a:f77c817efce8c6da"
+		},
+		"2400000000000074": {
+			"type": "script",
+			"path": "scripts/shared/Engine.lua",
+			"checksum": "fnv1a:713983518a526cf4"
+		},
+		"2400000000000075": {
+			"type": "script",
+			"path": "scripts/shared/Roles.lua",
+			"checksum": "fnv1a:9dd99d280211a059"
+		},
+		"2400000000000076": {
+			"type": "script",
+			"path": "scripts/shared/RoundNet.lua",
+			"checksum": "fnv1a:4cb0a02f52106cb5"
+		},
+		"2400000000000078": {
+			"type": "script",
+			"path": "scripts/shared/animations/killer/Falling.lua",
+			"checksum": "fnv1a:586129005d5ac31e"
+		},
+		"2400000000000079": {
+			"type": "script",
+			"path": "scripts/shared/animations/killer/Idle.lua",
+			"checksum": "fnv1a:c8a9dd38cb5b455b"
+		},
+		"240000000000007a": {
+			"type": "script",
+			"path": "scripts/shared/animations/killer/Jump.lua",
+			"checksum": "fnv1a:27ab26f64c3b6f64"
+		},
+		"240000000000007b": {
+			"type": "script",
+			"path": "scripts/shared/animations/killer/Sprint.lua",
+			"checksum": "fnv1a:69d5b109c8a138f4"
+		},
+		"240000000000007c": {
+			"type": "script",
+			"path": "scripts/shared/animations/killer/Walk.lua",
+			"checksum": "fnv1a:9510b524fe5980fc"
+		},
+		"240000000000007d": {
+			"type": "script",
+			"path": "scripts/Environment.server.luau",
+			"checksum": "fnv1a:a8446b144bf82461"
+		},
+		"240000000000007e": {
+			"type": "script",
+			"path": "scripts/autorun/UI.client.lua",
+			"checksum": "fnv1a:27fbd21c1e838103"
+		},
+		"240000000000007f": {
+			"type": "script",
+			"path": "scripts/shared/Teleport.lua",
+			"checksum": "fnv1a:dc477bfaa9ee1f10"
+		},
+		"2400000000000080": {
+			"type": "script",
+			"path": "scripts/autorun/Hitbox.client.lua",
+			"checksum": "fnv1a:c6fe09c3724a58fd"
+		},
+		"2400000000000081": {
+			"type": "script",
+			"path": "scripts/shared/Hitbox.lua",
+			"checksum": "fnv1a:fc645eebb5468534"
+		},
+		"2400000000000082": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/BlockIdle.lua",
+			"checksum": "fnv1a:fd97959aab0fa685"
+		},
+		"2400000000000083": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/BlockedSlash.lua",
+			"checksum": "fnv1a:eb673a8c870d39dc"
+		},
+		"2400000000000084": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/KillerHit.lua",
+			"checksum": "fnv1a:53e666628c6fba8f"
+		},
+		"2400000000000085": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/KillerSlash.lua",
+			"checksum": "fnv1a:ea095cdc4e7b842e"
+		},
+		"2400000000000086": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/Punch.lua",
+			"checksum": "fnv1a:32eeb78efbb6c0ea"
+		},
+		"2400000000000087": {
+			"type": "script",
+			"path": "scripts/autorun/Tint.client.lua",
+			"checksum": "fnv1a:26566e2a2f51aff3"
+		},
+		"2400000000000088": {
+			"type": "script",
+			"path": "scripts/autorun/Vignette.client.lua",
+			"checksum": "fnv1a:8be60e554cbf8530"
+		},
+		"240000000000008a": {
+			"type": "script",
+			"path": "scripts/autorun/MenuCam.client.lua",
+			"checksum": "fnv1a:d123e99ebdebf4b7"
+		},
+		"240000000000008b": {
+			"type": "script",
+			"path": "scripts/settings/Settings.lua",
+			"checksum": "fnv1a:ac63775ae61c57e9"
+		},
+		"240000000000008c": {
+			"type": "script",
+			"path": "scripts/characters/Registry.lua",
+			"checksum": "fnv1a:9d4a006cfe0c50d9"
+		},
+		"240000000000008d": {
+			"type": "script",
+			"path": "scripts/characters/survivors/Dan/Config.lua",
+			"checksum": "fnv1a:0413d9aea6a100a8"
+		},
+		"240000000000008e": {
+			"type": "script",
+			"path": "scripts/characters/killers/Jeff/Config.lua",
+			"checksum": "fnv1a:b611f013e55966da"
+		},
+		"240000000000008f": {
+			"type": "script",
+			"path": "scripts/core/Tuning.lua",
+			"checksum": "fnv1a:03f44a4b7c3830ad"
+		},
+		"2400000000000090": {
+			"type": "script",
+			"path": "scripts/core/Config.lua",
+			"checksum": "fnv1a:a8eff1c82d50e2b1"
+		},
+		"2400000000000091": {
+			"type": "script",
+			"path": "scripts/core/Roles.lua",
+			"checksum": "fnv1a:af7fc216620024cc"
+		},
+		"2400000000000092": {
+			"type": "script",
+			"path": "scripts/autorun/Cutscene.client.lua",
+			"checksum": "fnv1a:a25f43149ffc9bdd"
+		},
+		"2400000000000093": {
+			"type": "script",
+			"path": "scripts/autorun/ChaseMusic.client.lua",
+			"checksum": "fnv1a:c537162d021ceadb"
+		},
+		"2400000000000094": {
+			"type": "script",
+			"path": "scripts/cutscenes/scenes/KillerIntro.lua",
+			"checksum": "fnv1a:e0049efc87d44870"
+		},
+		"2400000000000095": {
+			"type": "script",
+			"path": "scripts/cutscenes/scenes/KillerOutro.lua",
+			"checksum": "fnv1a:8b6908421a5561ad"
+		},
+		"2400000000000096": {
+			"type": "script",
+			"path": "scripts/shared/AbilityConfig.lua",
+			"checksum": "fnv1a:6a60509288eaead3"
+		},
+		"2400000000000097": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Artful.lua",
+			"checksum": "fnv1a:6f9553ef79fd6641"
+		},
+		"2400000000000098": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Badware.lua",
+			"checksum": "fnv1a:7b3bd9afdc87fac2"
+		},
+		"2400000000000099": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Civilian.lua",
+			"checksum": "fnv1a:24ea0875994b62a9"
+		},
+		"240000000000009a": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Ghost.lua",
+			"checksum": "fnv1a:973382de2d0e2eba"
+		},
+		"240000000000009b": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Harken.lua",
+			"checksum": "fnv1a:52fdec166867ae56"
+		},
+		"240000000000009c": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Killdroid.lua",
+			"checksum": "fnv1a:d04b08e0da32a36c"
+		},
+		"240000000000009d": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Paranoy.lua",
+			"checksum": "fnv1a:6b964448baf4b55e"
+		},
+		"240000000000009e": {
+			"type": "script",
+			"path": "scripts/shared/CharConfig/Pursuer.lua",
+			"checksum": "fnv1a:1f010476a4efc2f7"
+		},
+		"240000000000009f": {
+			"type": "script",
+			"path": "scripts/shared/Credits.lua",
+			"checksum": "fnv1a:5f2d8444c15dcad9"
+		},
+		"24000000000000a0": {
+			"type": "script",
+			"path": "scripts/shared/Gamemodes.lua",
+			"checksum": "fnv1a:e981e3bdb1d7a903"
+		},
+		"24000000000000a1": {
+			"type": "script",
+			"path": "scripts/shared/Killers.lua",
+			"checksum": "fnv1a:c450b8f1b524a8c0"
+		},
+		"24000000000000a2": {
+			"type": "script",
+			"path": "scripts/shared/Maps.lua",
+			"checksum": "fnv1a:fe69401cd8aefe7d"
+		},
+		"24000000000000a3": {
+			"type": "script",
+			"path": "scripts/shared/SettingsConfig.lua",
+			"checksum": "fnv1a:65d99bbb05fa8578"
+		},
+		"24000000000000a4": {
+			"type": "script",
+			"path": "scripts/shared/SkinConfig/Artful.lua",
+			"checksum": "fnv1a:cf6c878a761af145"
+		},
+		"24000000000000a5": {
+			"type": "script",
+			"path": "scripts/shared/SkinConfig/Badware.lua",
+			"checksum": "fnv1a:2e6986487a56e8f6"
+		},
+		"24000000000000a6": {
+			"type": "script",
+			"path": "scripts/shared/SkinConfig/Harken.lua",
+			"checksum": "fnv1a:5131f9d82e7a6b5f"
+		},
+		"24000000000000a7": {
+			"type": "script",
+			"path": "scripts/shared/SkinConfig/Killdroid.lua",
+			"checksum": "fnv1a:d2806838b5c37742"
+		},
+		"24000000000000a8": {
+			"type": "script",
+			"path": "scripts/shared/SkinConfig/Pursuer.lua",
+			"checksum": "fnv1a:b5b2d704201511fc"
+		},
+		"24000000000000a9": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanBlock.lua",
+			"checksum": "fnv1a:fe062a3ac0d53f9c"
+		},
+		"24000000000000aa": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanEatingGum.lua",
+			"checksum": "fnv1a:362d52f8e4e29696"
+		},
+		"24000000000000ab": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanOpenCanDrink.lua",
+			"checksum": "fnv1a:2838e83b517392f3"
+		},
+		"24000000000000ac": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanSword.lua",
+			"checksum": "fnv1a:ee33feb9b40dde38"
+		},
+		"24000000000000ad": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffDash.lua",
+			"checksum": "fnv1a:8a95a5c83c41e078"
+		},
+		"24000000000000ae": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffRage.lua",
+			"checksum": "fnv1a:4d58cab8d0736769"
+		},
+		"24000000000000af": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffSlash1.lua",
+			"checksum": "fnv1a:709002e96b259577"
+		},
+		"24000000000000b0": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffSlash2.lua",
+			"checksum": "fnv1a:015cffa2a7dc2d7b"
+		},
+		"24000000000000b1": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffSlash3.lua",
+			"checksum": "fnv1a:8491891ec329a604"
+		},
+		"24000000000000b2": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffStunned.lua",
+			"checksum": "fnv1a:53e666628c6fba8f"
+		},
+		"24000000000000b3": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffStunnedAlt.lua",
+			"checksum": "fnv1a:ad97b5434a57b832"
+		},
+		"24000000000000b4": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/JeffThrow.lua",
+			"checksum": "fnv1a:73ba4ed24986d98d"
+		},
+		"24000000000000b6": {
+			"type": "script",
+			"path": "scripts/ui/spec/Assets.lua",
+			"checksum": "fnv1a:fb294449456cb74c"
+		},
+		"24000000000000b7": {
+			"type": "script",
+			"path": "scripts/ui/spec/MainGui.lua",
+			"checksum": "fnv1a:8ac9afd651553581"
+		},
+		"24000000000000b8": {
+			"type": "script",
+			"path": "scripts/ui/spec/Templates.lua",
+			"checksum": "fnv1a:f4361d92b8a4bc97"
+		},
+		"24000000000000b9": {
+			"type": "script",
+			"path": "scripts/autorun/DullCam.client.lua",
+			"checksum": "fnv1a:0d875e62d5fbb742"
+		},
+		"24000000000000ba": {
+			"type": "script",
+			"path": "scripts/shared/Props.lua",
+			"checksum": "fnv1a:2e22d5ac17aa81e0"
+		},
+		"24000000000000bb": {
+			"type": "script",
+			"path": "scripts/shared/Weapons.lua",
+			"checksum": "fnv1a:92c9e3a0cf999f75"
+		},
+		"24000000000000bc": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanDrinkCan.lua",
+			"checksum": "fnv1a:846b4029a31b64c6"
+		},
+		"24000000000000bd": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DanSwing.lua",
+			"checksum": "fnv1a:d2bbe89d083999a0"
+		},
+		"24000000000000be": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/DrinkCan.lua",
+			"checksum": "fnv1a:750386aedfb94531"
+		},
+		"24000000000000bf": {
+			"type": "script",
+			"path": "scripts/shared/animations/actions/SwingSword.lua",
+			"checksum": "fnv1a:abdddabfbc2cdf24"
+		},
+		"24000000000000c0": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/DeafeningRoarAnim.lua",
+			"checksum": "fnv1a:c63cfa9bd7e6fe52"
+		},
+		"24000000000000c1": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/ExecutionAnim.lua",
+			"checksum": "fnv1a:316923ad9c25c6e6"
+		},
+		"24000000000000c2": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/ExecutionVictimAnim.lua",
+			"checksum": "fnv1a:61d77aab2e143094"
+		},
+		"24000000000000c3": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/IdleAnim.lua",
+			"checksum": "fnv1a:8dd604a3ca21f831"
+		},
+		"24000000000000c4": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeDeafeningRoarAnim.lua",
+			"checksum": "fnv1a:e6698166168196fa"
+		},
+		"24000000000000c5": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeExecutionAnim.lua",
+			"checksum": "fnv1a:98f96147a5a20428"
+		},
+		"24000000000000c6": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeIdleAnim.lua",
+			"checksum": "fnv1a:3393d41236c6a154"
+		},
+		"24000000000000c7": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeKnifeTossAnim.lua",
+			"checksum": "fnv1a:860f7c1c7bfb53ed"
+		},
+		"24000000000000c8": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeLungeAnim.lua",
+			"checksum": "fnv1a:12622d4f924adfc5"
+		},
+		"24000000000000c9": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeLungeWindupAnim.lua",
+			"checksum": "fnv1a:ce80167c45f89d9d"
+		},
+		"24000000000000ca": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeRunAnim.lua",
+			"checksum": "fnv1a:2eadf26ec056821f"
+		},
+		"24000000000000cb": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeSlashAnim.lua",
+			"checksum": "fnv1a:1a66347c95a2ccbc"
+		},
+		"24000000000000cc": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeTossAnim.lua",
+			"checksum": "fnv1a:66bc6900162ac2d7"
+		},
+		"24000000000000cd": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/KnifeWalkAnim.lua",
+			"checksum": "fnv1a:82861e5ba33b5ed4"
+		},
+		"24000000000000ce": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/LungeAnim.lua",
+			"checksum": "fnv1a:2d3c850941aafc18"
+		},
+		"24000000000000cf": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/LungeWindupAnim.lua",
+			"checksum": "fnv1a:ecb8ebc2b76f71e7"
+		},
+		"24000000000000d0": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/RunAnim.lua",
+			"checksum": "fnv1a:3e15937cd146b959"
+		},
+		"24000000000000d1": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/SlashAnim.lua",
+			"checksum": "fnv1a:924292ebd82c680d"
+		},
+		"24000000000000d2": {
+			"type": "script",
+			"path": "scripts/shared/animations/jeff/WalkAnim.lua",
+			"checksum": "fnv1a:b142d53f031b6871"
+		},
+		"24000000000000d3": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorHurtIdleAnim.lua",
+			"checksum": "fnv1a:a4433d1f1b6cd62b"
+		},
+		"24000000000000d4": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorHurtRunAnim.lua",
+			"checksum": "fnv1a:ebf3d64a043d158e"
+		},
+		"24000000000000d5": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorHurtWalkAnim.lua",
+			"checksum": "fnv1a:e0c256f376b4b5a6"
+		},
+		"24000000000000d6": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorIdle2Anim.lua",
+			"checksum": "fnv1a:558f3db9d009b356"
+		},
+		"24000000000000d7": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorRunAnim.lua",
+			"checksum": "fnv1a:20e1e75bcc55997a"
+		},
+		"24000000000000d8": {
+			"type": "script",
+			"path": "scripts/shared/animations/survivor/SurvivorWalkAnim.lua",
+			"checksum": "fnv1a:0f491de4b50b8370"
+		}
+	}
+}
